@@ -113,9 +113,9 @@ Predicts stock trends using **LSTMs and time series forecasting**.
 
 ## 🌐 Connect With Me
 
-* 📧 **Email:** [ayush.chaubey@example.com](mailto:chaubeyayush04@gmail.com)
+* 📧 **Email:** [ayush.chaubey@pothole.com](mailto:chaubeyayush04@gmail.com)
 * 💼 **LinkedIn:** [linkedin.com/in/ayushchaubey](www.linkedin.com/in/ayush-chaubey-90751422b)
-* 💻 **Portfolio Website:** [ayushchaubey.github.io](ayushchaubey.com) *(if available)*
+* 💻 **Portfolio Website:** [ayushchaubey.github.io](ayushchaubey.de)
 * 🐙 **GitHub:** [github.com/ayushchaubey](https://github.com/CrackersAyush24)
 
 ---
